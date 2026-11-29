@@ -279,6 +279,28 @@
    }
   },
   {
+   "code": "math.groups",
+   "island": "numbers",
+   "active": true,
+   "mechanic": "group",
+   "min_level": 1,
+   "max_level": 6,
+   "requires": [],
+   "title": {
+    "sk": "Skupiny",
+    "de": "Gruppen bilden",
+    "en": "Making groups"
+   },
+   "levels": {
+    "1": "po 2, do 6",
+    "2": "po 2–3, do 9",
+    "3": "po 3–4, do 12",
+    "4": "po 2–5, do 15",
+    "5": "po 2–4, so zvyškom",
+    "6": "po 3–5, do 20, so zvyškom"
+   }
+  },
+  {
    "code": "math.number_line",
    "island": "numbers",
    "active": true,
@@ -596,6 +618,36 @@
     "5": "+ N P K, malé písmená",
     "6": "+ V R Z Š D C Ž"
    }
+  },
+  {
+   "code": "read.two_langs",
+   "island": "read",
+   "active": true,
+   "mechanic": "pick_one",
+   "min_level": 1,
+   "max_level": 6,
+   "requires": [],
+   "title": {
+    "sk": "To isté písmeno, iný zvuk",
+    "de": "Gleicher Buchstabe, anderer Laut",
+    "en": "Same letter, different sound"
+   },
+   "levels": {
+    "1": "prvé písmeno slova, 2 možnosti: správne a tak, ako by sa hláska písala v druhom jazyku",
+    "2": "to isté, viac slov",
+    "3": "3 možnosti",
+    "4": "3 možnosti, malé písmená",
+    "5": "4 možnosti",
+    "6": "4 možnosti, malé písmená"
+   },
+   "langs": [
+    "sk",
+    "de"
+   ],
+   "needs_langs": [
+    "sk",
+    "de"
+   ]
   },
   {
    "code": "read.syllable",
@@ -1058,6 +1110,56 @@
    ]
   },
   {
+   "code": "sp.case",
+   "island": "speak",
+   "active": true,
+   "mechanic": "pick_one",
+   "min_level": 1,
+   "max_level": 6,
+   "requires": [],
+   "title": {
+    "sk": "Wo? Wohin? (nemčina)",
+    "de": "Wo? Wohin? – im, in der, in den …",
+    "en": "Wo? Wohin? (German)"
+   },
+   "levels": {
+    "1": "kde je (im, auf dem, mit dem), 2 možnosti",
+    "2": "kde je, 3 možnosti",
+    "3": "vzor + druhý pád (ist im → springt in den), 2 možnosti",
+    "4": "vzor + druhý pád, 3 možnosti",
+    "5": "kde je / kam ide, 3 možnosti",
+    "6": "kde je / kam ide, 4 možnosti"
+   },
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "code": "sp.tense",
+   "island": "speak",
+   "active": true,
+   "mechanic": "pick_one",
+   "min_level": 1,
+   "max_level": 6,
+   "requires": [],
+   "title": {
+    "sk": "Gestern, heute, morgen (nemčina)",
+    "de": "Gestern, heute, morgen",
+    "en": "Yesterday, today, tomorrow (German)"
+   },
+   "levels": {
+    "1": "gestern, 2 vety",
+    "2": "gestern, 3 vety",
+    "3": "morgen, 2 vety",
+    "4": "gestern alebo morgen",
+    "5": "aj veta bez inverzie (Gestern ich habe …)",
+    "6": "4 vety"
+   },
+   "langs": [
+    "de"
+   ]
+  },
+  {
    "code": "logic.shadow_match",
    "island": "logic",
    "active": true,
@@ -1099,6 +1201,50 @@
     "4": "doplň do 5 bez prázdnych miest",
     "5": "doplň do 10 bez prázdnych miest",
     "6": "doplň do 10, 4 možnosti"
+   }
+  },
+  {
+   "code": "math.twenty",
+   "island": "numbers",
+   "active": true,
+   "mechanic": "pick_one",
+   "min_level": 1,
+   "max_level": 6,
+   "requires": [],
+   "title": {
+    "sk": "Dvadsiatkové pole",
+    "de": "Zwanzigerfeld",
+    "en": "Twenty frame"
+   },
+   "levels": {
+    "1": "koľko bodiek: desať a niekoľko (11–15), 3 možnosti",
+    "2": "koľko bodiek do 20, 4 možnosti",
+    "3": "sčítanie bez prechodu cez desiatku v poli (12 + 5)",
+    "4": "sčítanie s prechodom cez desiatku v poli (8 + 5)",
+    "5": "odčítanie v poli (15 − 3, 13 − 5)",
+    "6": "sčítanie a odčítanie do 20 v poli, 4 možnosti"
+   }
+  },
+  {
+   "code": "math.double",
+   "island": "numbers",
+   "active": true,
+   "mechanic": "pick_one",
+   "min_level": 1,
+   "max_level": 6,
+   "requires": [],
+   "title": {
+    "sk": "Zdvojovanie a polovica",
+    "de": "Verdoppeln und Halbieren",
+    "en": "Doubles and halves"
+   },
+   "levels": {
+    "1": "1 + 1 až 3 + 3 s obrázkami, 3 možnosti",
+    "2": "do 5 + 5 s obrázkami",
+    "3": "do 5 + 5 číslami",
+    "4": "do 10 + 10 číslami",
+    "5": "polovica z párneho čísla do 10",
+    "6": "polovica do 20 a susedné príklady (6 + 7)"
    }
   },
   {

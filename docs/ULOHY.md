@@ -58,6 +58,12 @@ read.abc — Abeceda: ktoré písmeno príde ďalej / chýba / je pred.
 math.money — Koľko je to peňazí? (mince 1 a 2; eurá v SK/DE, libry v EN).
 1: 1–3 mince po 1 · 2: 1–5 mincí po 1 · 3: mince 1 a 2 spolu do 6 · 4: mince 1 a 2 spolu do 10 · 5: Kde je viac peňazí?
 
+## `math.double`
+
+math.double — Zdvojovanie a polovica.
+1: 1 + 1 až 3 + 3 s obrázkami, 3 možnosti · 2: do 5 + 5 s obrázkami · 3: do 5 + 5 číslami · 4: do 10 + 10 číslami
+5: polovica z párneho čísla do 10 · 6: polovica do 20, alebo susedný príklad (6 + 7)
+
 ## `write.elements`
 
 write.elements — Čiary a oblúky (grafomotorika pred písaním).
@@ -128,7 +134,7 @@ fill.matrix — Doplň okienko. Riadok = tvar, stĺpec = farba (alebo veľkosť)
 math.add_sub — Sčítanie a odčítanie.
 1: + do 5 s obrázkami · 2: + a − do 5 s obrázkami · 3: + a − do 10 s obrázkami
 4: + a − do 10 číslami · 5: do 20 bez prechodu cez desiatku · 6: do 20 s prechodom cez desiatku
-2. ročník (Andrej 17. 11.): 7: celé desiatky do 100 (30 + 40) · 8: do 100 bez prechodu (43 + 5, 68 − 20)
+2. ročník: 7: celé desiatky do 100 (30 + 40) · 8: do 100 bez prechodu (43 + 5, 68 − 20)
 9: do 100 s prechodom cez desiatku (38 + 7, 52 − 8)
 
 ## `math.number_line`
@@ -138,6 +144,27 @@ math.number_line — Ktoré číslo chýba?
 5: odzadu (20 → 0) – rad bez osi · 6: po dvoch alebo po desiatkach do 100
 7: do 100 po jednej · 8: po piatich alebo po desiatkach od iného čísla (3, 13, 23…) · 9: odzadu po 2, 5, 10 – rad bez osi
 
+## `sp.case`
+
+sp.case — „Die Katze ist ___ Korb.“ → im · „Die Katze springt ___ Korb.“ → in den · „Ich fahre ___ Fahrrad.“ → mit dem.
+1: kde je (datív), 2 možnosti · 2: kde je, 3 možnosti
+3–4: dvojica – hotová veta ako vzor a pod ňou druhý pád („ist im Korb“ → „springt ___ Korb“), 2 / 3 možnosti
+5: kde je / kam ide náhodne, 3 možnosti · 6: 4 možnosti
+Farba pri možnostiach = rod podstatného mena (ako v škole); o páde rozhoduje sloveso.
+
+## `sp.tense`
+
+sp.tense — „Heute esse ich ein Eis. Und gestern?“ → „Gestern habe ich ein Eis gegessen.“
+1: gestern, 2 vety · 2: gestern, 3 vety · 3: morgen, 2 vety · 4: gestern alebo morgen
+5–6: aj veta bez inverzie („Gestern ich habe …“), 6: 4 vety
+
+## `math.groups`
+
+math.groups — Skupiny. Dieťa krúžkuje prstom (alebo ťuká na zvieratká po jednom), kým nie sú
+všetky v skupinách. Príprava na násobenie a delenie (koľko skupín po N, čo zostane), bez čítania.
+1: po 2, bez zvyšku, do 6 · 2: po 2–3, do 9 · 3: po 3–4, do 12 · 4: po 2–5, do 15
+5: po 2–4, so zvyškom · 6: po 3–5, do 20, so zvyškom alebo bez
+
 ## `read.listen`
 
 read.listen — Počúvaj príbeh a odpovedz Áno/Nie (porozumenie počutému).
@@ -145,7 +172,7 @@ read.listen — Počúvaj príbeh a odpovedz Áno/Nie (porozumenie počutému).
 
 ## `logic.odd_category`
 
-logic.odd_category — Čo sem nepatrí? (obrázky z rôznych skupín).
+logic.odd_category — Čo sem nepatrí? (obrázky z rôznych skupín). Po vyriešení appka povie prečo.
 
 ## `logic.odd_shape`
 
@@ -321,10 +348,23 @@ read.build — „Poskladaj slovo. Ťukaj na písmená po poradí.“ Obrázok, 
 
 ## `math.times`
 
-math.times — Násobilka (2. ročník, Andrej 17. 11.: „úrovne rozšír“). SK ŠVP 2. ročník (násobilka 2–5),
+math.times — Násobilka (2. ročník). SK ŠVP 2. ročník (násobilka 2–5),
 AT 2. Schulstufe (Einmaleins), EN Year 2 (2, 5, 10). Znak: SK, DE „·“, EN „×“.
 1: · 2 do 5 · 2: · 10 · 3: · 5 · 4: · 2, 5, 10 do 10 · 5: · 3 a · 4 · 6: · 6 až · 9
 Nesprávne možnosti sú typické chyby: susedné číslo v rade násobkov, súčet namiesto súčinu, ±1.
+
+## `math.twenty`
+
+math.twenty — Dvadsiatkové pole (dva riadky po desať, medzera za piatym políčkom).
+1: koľko bodiek, 11–15, 3 možnosti · 2: 11–20, 4 možnosti · 3: sčítanie bez prechodu (12 + 5)
+4: sčítanie s prechodom cez desiatku (8 + 5) · 5: odčítanie (15 − 3, 13 − 5) · 6: zmes 3–5, 4 možnosti
+
+## `read.two_langs`
+
+read.two_langs — To isté písmeno, iný zvuk (dieťa so slovenčinou aj nemčinou).
+Appka povie slovo a dieťa hľadá prvé písmeno; hlavná zlá možnosť je zápis tej istej hlásky v druhom jazyku.
+1: 2 možnosti, len páry Z/C a W/V (SK: C/Z, V/W) · 2: 2 možnosti, všetky páry · 3: 3 možnosti
+4: 3 možnosti, malé písmená · 5: 4 možnosti · 6: 4 možnosti, malé písmená. Iný jazyk úlohy ako nemčina → slovenská vetva.
 
 ## `vocab.find_word`
 
