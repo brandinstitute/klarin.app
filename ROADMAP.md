@@ -6,7 +6,7 @@ Najväčšiu pomoc potrebujeme pri bodoch označených **🙋 hľadáme pomoc**.
 | # | Téma | Stav | Kto môže pomôcť |
 |---|---|---|---|
 | 1 | **Písané písmo:** po písmenách spájanie do slov a krátkych viet (slovenské školské písmo) | rozpracované | učiteľky 1. ročníka: poradie, typické chyby |
-| 2 | **Viac slov:** slovná zásoba má zatiaľ 100 slov, chceme aspoň 300 v kategóriách (domov, škola, príroda, jedlo, pocity…) | 🙋 hľadáme pomoc | ktokoľvek: návrhy slov s prekladom |
+| 2 | **Viac slov:** slovná zásoba má zatiaľ 241 slov, chceme aspoň 300 v kategóriách (domov, škola, príroda, jedlo, pocity…) | 🙋 hľadáme pomoc | ktokoľvek: návrhy slov s prekladom |
 | 3 | **Prirodzená nemčina:** zadania, ktoré znejú ako od pani učiteľky v Rakúsku alebo Nemecku (aj rakúske varianty, napr. *Jänner*) | 🙋 hľadáme pomoc | rodení hovoriaci, učitelia DaZ |
 | 4 | **Prirodzená angličtina** pre malé deti | 🙋 hľadáme pomoc | rodení hovoriaci |
 | 5 | **Úrovne pre 7–8 rokov:** čítanie s porozumením, jednoduché slovné úlohy, sčítanie s prechodom cez desiatku | plánované | učitelia 1. a 2. ročníka |
