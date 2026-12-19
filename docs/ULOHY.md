@@ -118,6 +118,25 @@ logic.same — Nájdi rovnaký.
 1: obrázok medzi 3 rôznymi · 2: tvar medzi 3 inými tvarmi · 3: 4 tvary, líšia sa tvarom alebo farbou
 4: 4 tvary, líšia sa aj veľkosťou · 5: dvojica tvarov, záleží na poradí · 6: trojica tvarov
 
+## `math.equations`
+
+math.equations — Príklady ako v pracovnom zošite:
+`5 + _ = 14`, `4 + 8 = _`, `2 · 3 = _`. Okienko je vo výsledku, v druhom aj v prvom člene,
+na vyšších úrovniach aj obrátene (`15 = _ + 7`, ako UK „7 = ? − 9“).
+
+Rebríček:
+1: + (a − malými číslami) do 5, výsledok · 2: + a − do 10, výsledok
+3: + a − do 10, výsledok a druhý člen (rozklady 10) · 4: do 20 bez prechodu cez 10, výsledok a druhý člen
+5: do 20 s prechodom cez 10, výsledok · 6: do 20, okienko kdekoľvek aj obrátene
+7: do 100 bez prechodu (desiatky, dvojciferné ± jednociferné / desiatky / dvojciferné), výsledok a druhý člen
+8: do 100 s prechodom, okienko kdekoľvek · 9: násobilka 2, 5, 10 (a 1) a delenie, výsledok a druhý člen
+10: celá malá násobilka a delenie, okienko kdekoľvek · 11: · a : mimo malej násobilky do 100 (4 · 12, 60 : 3), výsledok
+12: + a − do 1000 spamäti (trojciferné ± jednotky, desiatky, stovky), okienko kdekoľvek
+Delenie so zvyškom (metodika úroveň 11) zatiaľ nie – potrebuje dve okienka.
+
+Odpoveď: úrovne 1–2 výber zo štyroch čísel, od úrovne 3 dieťa číslo naťuká na číselnej klávesnici
+([Task.keypadAnswer]). Znamienka: SK a DE „·“ a „:“, EN „×“ a „÷“. Žiadne záporné čísla, delenie bez zvyšku.
+
 ## `fill.sequence`
 
 fill.sequence — Čo príde ďalej? Rad podľa pravidla, posledné okienko je prázdne.
@@ -370,3 +389,37 @@ Appka povie slovo a dieťa hľadá prvé písmeno; hlavná zlá možnosť je zá
 
 vocab.find_word — Počuješ slovo, nájdeš obrázok.
 1–3: 2/3/4 obrázky z rôznych skupín · 4–6: 4/6/6 obrázkov z jednej skupiny (ťažšie rozlíšiť)
+
+## `write.letter_row`
+
+write.letter_row — To isté písmeno celý riadok, pomoc ubúda zľava doprava.
+1–2: 3× · 3–4: 4× · 5–6: 5×. Slovenčina striedavo veľké a malé tlačené, nemčina a angličtina hlavne malé.
+
+## `write.case_pairs`
+
+write.case_pairs — Striedavo veľké a malé písmeno: „A a A a“ (od 4. úrovne tri dvojice).
+
+## `write.words`
+
+write.words — Slabiky a prvé slová zo známych písmen.
+1: slabika s plnou predlohou · 2: diktát slabiky · 3: slovo, plná predloha · 4: slovo, bodkovaná
+5: odpis slova (len štartová bodka pri prvom písmene) · 6: zrakový diktát (slovo sa pri písaní schová) alebo
+diktát (slovo len zaznie). Angličtina nemá slabiky: od 1. úrovne krátke slová.
+
+## `write.sentences`
+
+write.sentences — Prvé vety: 1 plná predloha · 2 bodkovaná · 3 len štartové bodky · 4 odpis · 5 zrakový diktát ·
+6 diktát (veta len zaznie).
+
+## `write.my_name`
+
+write.my_name — Vlastné meno (metodika: prvé slovo dieťaťa, silná motivácia; SK tlačené veľkými).
+1 plná predloha · 2 bodkovaná · 3 štartové bodky · 4 odpis · 5 zrakový diktát · 6 naspamäť bez predlohy.
+Meno bez predlohy niektorého písmena alebo dlhšie ako 10 písmen: namiesto mena prvé slovo z písanky.
+
+## `write.cursive_letters`
+
+write.cursive_letters — Písané písmená po jednom (len pri písanom písme v profile; metodika: písaný tvar
+k tlačenému, číslované ťahy, potom bodkované a len štart). Tlačený tvar je hore ako vzor na prepis.
+1–2: nové malé písmená s plnou predlohou · 3: bodkované · 4: len štartová bodka · 5: veľké s predlohou ·
+6: veľké bodkované. Poradie písmen ako pri tlačených.

@@ -43,8 +43,8 @@ if all(isinstance(t, dict) for t in texts.values()):
     for l in LANGS:
         for other in LANGS:
             for k in sorted(keys[other] - keys[l]):
-                if k.startswith('phon.'):
-                    continue  # hlásky písmen má každý jazyk vlastné / letter sounds are language-specific
+                if k.startswith(('phon.', 'wwrite.', 'wsent.')):
+                    continue  # hlásky, slová a vety na písanie má každý jazyk vlastné / letter sounds, writing words and sentences are language-specific
                 err(f'obsah/texty/{l}.json', f'chýba kľúč / missing key "{k}" (je v {other}.json)')
     for k in sorted(keys['sk'] & keys['de'] & keys['en']):
         vals = {l: texts[l][k] for l in LANGS}
@@ -91,8 +91,8 @@ if isinstance(skills, dict):
             if not str(s.get('title', {}).get(l, '')).strip():
                 err(where, f'chýba názov / missing title "{l}"')
         lo, hi = s.get('min_level', 1), s.get('max_level', 1)
-        if not (isinstance(lo, int) and isinstance(hi, int) and 1 <= lo <= hi <= 9):
-            err(where, f'úrovne musia byť 1 ≤ min_level ≤ max_level ≤ 9 (je {lo}–{hi})')
+        if not (isinstance(lo, int) and isinstance(hi, int) and 1 <= lo <= hi <= 12):
+            err(where, f'úrovne musia byť 1 ≤ min_level ≤ max_level ≤ 12 (je {lo}–{hi})')
         for r in s.get('requires', []):
             if r not in codes:
                 err(where, f'nadväzuje na neexistujúcu zručnosť / requires unknown "{r}"')

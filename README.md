@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img src="docs/obrazky/ostrovy.jpg" alt="Desať ostrovov v appke KLARIN" width="48%">
+  <img src="docs/obrazky/ostrovy.jpg" alt="Polička s oblasťami učenia v appke KLARIN" width="48%">
   <img src="docs/obrazky/poskladaj_slovo.jpg" alt="Úloha: poskladaj slovo" width="48%">
-  <img src="docs/obrazky/obtahovanie.jpg" alt="Úloha: obťahuj obrázok" width="48%">
-  <img src="docs/obrazky/pocitanie.jpg" alt="Úloha: koľko ich je?" width="48%">
+  <img src="docs/obrazky/obtahovanie.jpg" alt="Úloha: napíš písmeno" width="48%">
+  <img src="docs/obrazky/pocitanie.jpg" alt="Úloha: koľko to je?" width="48%">
 </p>
 
 ---
